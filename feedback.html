@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            background-image: url(data:image/jpeg;base64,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);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        h1 {
+            text-align: center;
+            font-style: italic;
+            margin: 20px;
+        }
+        .form{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        form{
+            width: 40vw;
+            height: 75vh;
+            border: 3px solid white;
+            border-radius: 20px;
+            padding: 10px;
+            margin: 10px 450px;
+            background-color:lightblue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+    
+        }
+        form h1{
+            color: lightseagreen;
+        }
+        label{
+            font-size: 18px;
+            font-weight: bold;
+           
+        }
+        input{
+       
+            border: 4px solid white;
+            border-radius: 10px;
+            width: 35vw;
+            height: 20vh;
+            font-weight: 700;
+        }
+        textarea{
+            border: 4px solid white;
+            border-radius: 10px;
+            width: 35vw;
+            height: 30vh;
+            font-weight: 700;
+      
+        }
+        select{
+            border: 4px solid white;
+            border-radius: 10px;
+            width: 35vw;
+            height: 30vh;
+            font-weight: 700;
+        }
+        button{
+            font-size: 18px;
+            font-weight: bold;
+           border: 3px solid white;
+            border-radius: 10px;
+            background-color: lightskyblue;
+            cursor: pointer;
+            width: 35vw;
+            height: 30vh;  
+        }
+        input:focus{
+            background-color: lightskyblue;
+            color:darkblue;
+        }
+        textarea:focus{
+            background-color: lightskyblue;
+            color:darkblue;
+        }
+        select:focus{
+             background-color: lightskyblue;
+            color:darkblue;
+        } 
+        button:hover{
+            background-color: darkcyan;
+        }
+        @media(max-width:600px) {
+         h1{
+            text-align: center;
+         }
+         form{
+            margin: 5px 100px
+         }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Your Feedback Is Important For Us</h1>
+    <div class="form">
+    <form action="submitus" method="post">
+        <h1>Feedback Form</h1>
+        <label for="text" id="text">Name</label><br>
+        <input type="text" id="name" placeholder="Enter your name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" placeholder="Enter your email" required><br><br>
+
+        <label for="Feedback">Feedback</label><br>
+        <textarea id="Feedback" placeholder="Enter your feedback" required></textarea><br><br>
+
+        <select>
+            <option>Suggestion</option>
+            <option>Complaint</option>
+            <option>Problem</option>
+        </select><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    </div>
+</body>
+
+</html>
